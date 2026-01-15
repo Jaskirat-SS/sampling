@@ -40,30 +40,35 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `3`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of the survey is to collect information about student's music taste at different age spans and to check if there is any correlation between age group and music tastes.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+The target population will be individuals in the age group of 25 to 30 and who self-identify as active music listener.
+Sampling frame: To recruit a sample from the population, we will use an address registry or email registry. 
+Sampling Units: An individual person will be the sampling unit
+We will use random sampling strategy
+
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. Please enter your personal information (name, phone number/email)?
+2. Are you aged 25 or above? Yes/No
+3. Would you self-identify as an active music listener? Yes/No
+4. When you were in the age of 10-15 what were your favourite music genres? (a)Classical, (b)Jazz, (c) Rock, (d)Pop, (e) Hip-hop / Rap, (f) Blues, (g) Country, (h) Electronic (EDM), (i)R&B / Soul, (j) Folk, (k) Reggae, (l) Metal, (m) Other.
+5. What was your perception of popular music when you were in the age group of 10-15? (a)Very positive, (b) Somewhat positive, (c) Neutral, (d) Somewhat negative, (e) Very negative
+6. When you were in the age of 16-20 what were your favourite music genres? (a)Classical, (b)Jazz, (c) Rock, (d)Pop, (e) Hip-hop / Rap, (f) Blues, (g) Country, (h) Electronic (EDM), (i)R&B / Soul, (j) Folk, (k) Reggae, (l) Metal, (m) Other.
+7. What was your perception of popular music when you were in the age group of 16-20? (a)Very positive, (b) Somewhat positive, (c) Neutral, (d) Somewhat negative, (e) Very negative
+8. When you were in the age of 21-25 what were your favourite music genres? (a)Classical, (b)Jazz, (c) Rock, (d)Pop, (e) Hip-hop / Rap, (f) Blues, (g) Country, (h) Electronic (EDM), (i)R&B / Soul, (j) Folk, (k) Reggae, (l) Metal, (m) Other.
+9. What was your perception of popular music when you were in the age group of 21-25? (a)Very positive, (b) Somewhat positive, (c) Neutral, (d) Somewhat negative, (e) Very negative
+10. If you are older than 25 what is your favourite music genres? (a)Classical, (b)Jazz, (c) Rock, (d)Pop, (e) Hip-hop / Rap, (f) Blues, (g) Country, (h) Electronic (EDM), (i)R&B / Soul, (j) Folk, (k) Reggae, (l) Metal, (m) Other.
+11. If you are older than 25, what is your perception of popular music? (a)Very positive, (b) Somewhat positive, (c) Neutral, (d) Somewhat negative, (e) Very negative
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +76,19 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: The sample from the population was selected through probability based household sampling method
+2. Sample size: The total sample size is 80,000 individuals (60,000 regular sample, 20,000 oversample).
+3. Target population: The target population all persons 15 years of age and older in Canada, excluding residents of the Yukon, Northwest Territories, and Nunavut, full-time residents of institutions, and residents of First Nations reserves.
+4. Sampling frame: The samples were probably drawn from an address register.
+5. Survey mode(s): Data was collected through electronic questionnaire (EQ) or through CATI (computer assisted telephone interviewing).
+6. Timeline: The timeline for collection of data is from 2023-09-15 to 2024-03-30
+7. Response rate: The response rate was about 40.9%.
+8. Weights: The number of people in the population represented by a single sample is called the weighting factor or weights. The weights were adjusted for non-response rates as well as on income distribution. The survey uses both estimation and bootstrap weights.
+9. Data processing: They used Social Survey Processing Environment (SSPE) to automate the processing of the survey. Data verification was done with the help of consistency and flow edits. 
+10. Cleaning, imputation, etc: Donor imputation method was utlised to perform imputation. It uses donor records found through a score function to impute missing values.
+11. Sources of error: The survey accounts for the following errors: (a) Non-sampling error, (b) Non-response bias, (c) Coverage error.
+12. Limitations, known biases, etc: One limitation of the sample is that it excluded Canadian nationals living in the regions of Yukon, Northwest Territories, and Nunavut. All these regions are underdeveloped and any policy development using this might not apply to those regions.
+13. Link to documentation and any additional sources used: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1526823
 ```
 
 ## Rubric
